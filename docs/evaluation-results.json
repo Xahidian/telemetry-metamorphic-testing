@@ -1,0 +1,219 @@
+{
+  "baseline_all_pass": true,
+  "baseline": {
+    "MR1 temp step scaling (relational)": true,
+    "MR2 temp anchors (anchor)": true,
+    "MR3 pressure proportionality (relational)": true,
+    "MR4 pressure anchor (anchor)": true,
+    "MR5 alarm monotonic in temperature (relational)": true,
+    "MR6 alarm boundary (boundary)": true,
+    "MR7 warning boundary (boundary)": true,
+    "MR8 stale boundary + monotonic (boundary)": true,
+    "MR9 fuel-efficiency scaling (relational)": true,
+    "MR10 fuel-efficiency anchor (anchor)": true,
+    "MR11 alarm invariance to rpm/fuel (invariance)": true
+  },
+  "matrix": {
+    "temp_conversion": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": true,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "pressure_conversion": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": true,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "alarm_threshold": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": true,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "warning_threshold": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": true,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": true
+    },
+    "pressure_alarm_ignored": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": true,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "stale_check": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": true,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "fuel_efficiency": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": true,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "temp_nonlinear": {
+      "MR1 temp step scaling (relational)": true,
+      "MR2 temp anchors (anchor)": true,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "alarm_nonmonotonic": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": true,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "fuel_nonlinear": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": true,
+      "MR10 fuel-efficiency anchor (anchor)": true,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "pressure_nonlinear": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": true,
+      "MR4 pressure anchor (anchor)": true,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": false
+    },
+    "alarm_rpm_coupled": {
+      "MR1 temp step scaling (relational)": false,
+      "MR2 temp anchors (anchor)": false,
+      "MR3 pressure proportionality (relational)": false,
+      "MR4 pressure anchor (anchor)": false,
+      "MR5 alarm monotonic in temperature (relational)": false,
+      "MR6 alarm boundary (boundary)": false,
+      "MR7 warning boundary (boundary)": false,
+      "MR8 stale boundary + monotonic (boundary)": false,
+      "MR9 fuel-efficiency scaling (relational)": false,
+      "MR10 fuel-efficiency anchor (anchor)": false,
+      "MR11 alarm invariance to rpm/fuel (invariance)": true
+    }
+  },
+  "detected_by": {
+    "temp_conversion": [
+      "MR2 temp anchors (anchor)"
+    ],
+    "pressure_conversion": [
+      "MR4 pressure anchor (anchor)"
+    ],
+    "alarm_threshold": [
+      "MR6 alarm boundary (boundary)"
+    ],
+    "warning_threshold": [
+      "MR7 warning boundary (boundary)",
+      "MR11 alarm invariance to rpm/fuel (invariance)"
+    ],
+    "pressure_alarm_ignored": [
+      "MR6 alarm boundary (boundary)"
+    ],
+    "stale_check": [
+      "MR8 stale boundary + monotonic (boundary)"
+    ],
+    "fuel_efficiency": [
+      "MR10 fuel-efficiency anchor (anchor)"
+    ],
+    "temp_nonlinear": [
+      "MR1 temp step scaling (relational)",
+      "MR2 temp anchors (anchor)"
+    ],
+    "alarm_nonmonotonic": [
+      "MR5 alarm monotonic in temperature (relational)"
+    ],
+    "fuel_nonlinear": [
+      "MR9 fuel-efficiency scaling (relational)",
+      "MR10 fuel-efficiency anchor (anchor)"
+    ],
+    "pressure_nonlinear": [
+      "MR3 pressure proportionality (relational)",
+      "MR4 pressure anchor (anchor)"
+    ],
+    "alarm_rpm_coupled": [
+      "MR11 alarm invariance to rpm/fuel (invariance)"
+    ]
+  },
+  "faults_detected": 12,
+  "faults_total": 12,
+  "relations_total": 11
+}
